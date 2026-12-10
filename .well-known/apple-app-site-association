@@ -2,9 +2,24 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["7DPUXKRGX4.app.ours.ios"],
+        "appIDs": [
+          "7DPUXKRGX4.app.ours.ios"
+        ],
         "components": [
-          { "/": "/ours-site/join.html", "?": { "code": "?*" }, "comment": "Ours invite links open the app" }
+          {
+            "/": "/ours-site/join.html",
+            "?": {
+              "code": "?*"
+            },
+            "comment": "Home invite links open the app"
+          },
+          {
+            "/": "/ours-site/join.html",
+            "?": {
+              "circle": "?*"
+            },
+            "comment": "Circle invite links open the app"
+          }
         ]
       }
     ]
